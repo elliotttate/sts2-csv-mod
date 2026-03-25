@@ -1,0 +1,11 @@
+{
+  "id": "csvmod",
+  "pck_name": "CsvMod",
+  "name": "CSV Data Override",
+  "author": "STS2MCP",
+  "description": "Export and live-edit card, potion, and relic values via CSV files",
+  "version": "1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": true
+}
